@@ -50,9 +50,9 @@ function parts(d){var p=String(d.data).split(' ');return{n:p[0],m:p.slice(1).joi
 function render(){
   app.innerHTML='';
   var h=el('header');
-  h.appendChild(el('div','kicker','28 novembre – 17 dicembre'));
-  h.appendChild(el('h1',null,'Per Deva'));
-  h.appendChild(el('p',null,'Una casella alla volta supererai questo esame :)'));
+  h.appendChild(el('div','kicker','21 dicembre – 13 gennaio'));
+  h.appendChild(el('h1',null,'Esame di Istituzioni Politiche'));
+  h.appendChild(el('p',null,'forza Devina :)'));
   if(!days){app.appendChild(h);app.appendChild(el('p','err','Sto caricando…'));return}
   var done=days.filter(isOpen).length;
   var bar=el('div','bar'),fill=el('i');fill.style.width=(done/days.length*100)+'%';bar.appendChild(fill);h.appendChild(bar);
