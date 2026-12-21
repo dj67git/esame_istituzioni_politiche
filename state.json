@@ -2,7 +2,7 @@
   "giorni": [
     {
       "data": "21 dic",
-      "cap1": false,
+      "cap1": true,
       "frase": "Oggi è il 21 dicembre"
     },
     {
