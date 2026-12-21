@@ -1,104 +1,124 @@
 {
   "giorni": [
     {
-      "data": "28 nov",
-      "cap1": true,
-      "frase": "Prima casella andata, forza Devina :)"
+      "data": "21 dic",
+      "cap1": false,
+      "frase": "Oggi è il 21 dicembre"
     },
     {
-      "data": "29 nov",
-      "cap1": true,
-      "frase": "Sìììì un'altra casellaa. Sei bravissima continua così <3"
+      "data": "22 dic",
+      "cap1": false,
+      "frase": "Oggi è il 22 dicembre"
     },
     {
-      "data": "30 nov",
-      "cap1": true,
-      "frase": "Ultima casella di novembre :)"
+      "data": "23 dic",
+      "cap1": false,
+      "frase": "Oggi è il 23 dicembre"
     },
     {
-      "data": "1 dic",
-      "cap1": true,
-      "frase": "Sono sicuro che ce la farai"
+      "data": "24 dic",
+      "cap1": false,
+      "frase": "Oggi è il 24 dicembre"
     },
     {
-      "data": "2 dic",
-      "cap1": true,
-      "frase": "Un capitolo alla volta studierai tuttoo"
+      "data": "25 dic",
+      "cap1": false,
+      "frase": "Oggi è il 25 dicembre"
     },
     {
-      "data": "3 dic",
-      "cap1": true,
-      "frase": "Scaccia sempre i brutti pensieri perchè tu sei fantastica"
+      "data": "26 dic",
+      "cap1": false,
+      "frase": "Oggi è il 26 dicembre"
     },
     {
-      "data": "4 dic",
-      "cap1": true,
-      "frase": "Tra una settimana ci vediamo :)"
+      "data": "27 dic",
+      "cap1": false,
+      "frase": "Oggi è il 27 dicembre"
     },
     {
-      "data": "5 dic",
-      "cap1": true,
-      "frase": "Non vedo l'ora di riabbracciarti"
+      "data": "28 dic",
+      "cap1": false,
+      "frase": "Oggi è il 28 dicembre"
     },
     {
-      "data": "6 dic",
-      "cap1": true,
-      "frase": "Deva cambusiera in azione"
+      "data": "29 dic",
+      "cap1": false,
+      "frase": "Oggi è il 29 dicembre"
     },
     {
-      "data": "7 dic",
-      "cap1": true,
-      "frase": "non ti preoccupare se non riesci a studiare ogni giorno, ti sei portata molto avanti e forse ti fa anche bene staccare un po'"
+      "data": "30 dic",
+      "cap1": false,
+      "frase": "Oggi è il 30 dicembre"
     },
     {
-      "data": "8 dic",
-      "cap1": true,
-      "frase": "Devina esausta, riposati che poi si torna a studiare :)"
+      "data": "31 dic",
+      "cap1": false,
+      "frase": "Oggi è il 31 dicembre"
     },
     {
-      "data": "9 dic",
-      "cap1": true,
-      "frase": "Hai superato la metà di questo conto alla rovescia, bravissima <3"
+      "data": "1 gen",
+      "cap1": false,
+      "frase": "Oggi è il 1 gennaio"
     },
     {
-      "data": "10 dic",
-      "cap1": true,
-      "frase": "Dai che domani ci vediamoo"
+      "data": "2 gen",
+      "cap1": false,
+      "frase": "Oggi è il 2 gennaio"
     },
     {
-      "data": "11 dic",
-      "cap1": true,
-      "frase": "Oggi ci vediamoo, yuppiiii :)"
+      "data": "3 gen",
+      "cap1": false,
+      "frase": "Oggi è il 3 gennaio"
     },
     {
-      "data": "12 dic",
-      "cap1": true,
-      "frase": "Oggi ci svegliamo insieme per la prima volta :,)"
+      "data": "4 gen",
+      "cap1": false,
+      "frase": "Oggi è il 4 gennaio"
     },
     {
-      "data": "13 dic",
-      "cap1": true,
-      "frase": "Uffa non siamo più insieme, però continua a studiareee"
+      "data": "5 gen",
+      "cap1": false,
+      "frase": "Oggi è il 5 gennaio"
     },
     {
-      "data": "14 dic",
-      "cap1": true,
-      "frase": "Oggi esame di inglese, avrai spaccato"
+      "data": "6 gen",
+      "cap1": false,
+      "frase": "Oggi è il 6 gennaio"
     },
     {
-      "data": "15 dic",
-      "cap1": true,
-      "frase": "-10 giorni a Natale :)"
+      "data": "7 gen",
+      "cap1": false,
+      "frase": "Oggi è il 7 gennaio"
     },
     {
-      "data": "16 dic",
-      "cap1": true,
-      "frase": "Forza manca poco, credo in tee"
+      "data": "8 gen",
+      "cap1": false,
+      "frase": "Oggi è il 8 gennaio"
     },
     {
-      "data": "17 dic",
-      "cap1": true,
-      "frase": "Sei stata bravissima Devina mia. Comunque vada domani sono tanto fiero di te, ti voglio bene <3"
+      "data": "9 gen",
+      "cap1": false,
+      "frase": "Oggi è il 9 gennaio"
+    },
+    {
+      "data": "10 gen",
+      "cap1": false,
+      "frase": "Oggi è il 10 gennaio"
+    },
+    {
+      "data": "11 gen",
+      "cap1": false,
+      "frase": "Oggi è il 11 gennaio"
+    },
+    {
+      "data": "12 gen",
+      "cap1": false,
+      "frase": "Oggi è il 12 gennaio"
+    },
+    {
+      "data": "13 gen",
+      "cap1": false,
+      "frase": "Oggi è il 13 gennaio"
     }
   ]
 }
