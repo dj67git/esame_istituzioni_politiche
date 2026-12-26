@@ -72,15 +72,28 @@ function render(){
 }
 
 function showModal(i){
-  markSeen(i);
   var d=days[i],ov=el('div','ov'),m=el('div','modal');
+
   m.appendChild(el('div','dt',d.data));
   m.appendChild(el('div','big','♥'));
   m.appendChild(el('p',null,d.frase));
+
   var c=el('button','btn','Chiudi');
-  function close(){ov.remove();render()}
-  c.onclick=close;ov.onclick=function(e){if(e.target===ov)close()};
-  m.appendChild(c);ov.appendChild(m);document.body.appendChild(ov);
+
+  function close(){
+    markSeen(i);
+    ov.remove();
+    render();
+  }
+
+  c.onclick=close;
+  ov.onclick=function(e){
+    if(e.target===ov)close();
+  };
+
+  m.appendChild(c);
+  ov.appendChild(m);
+  document.body.appendChild(ov);
 }
 
 async function load(){
